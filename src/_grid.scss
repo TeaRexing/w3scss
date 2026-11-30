@@ -68,7 +68,7 @@ $breakpoints: (
   }
 }
 
-@for $i from 1 through - 3 {
+@for $i from 1 through 3 {
   .#{$prefix}-gap-#{$i * 8} {
     gap: $i * $base-spacing;
   }
