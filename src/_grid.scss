@@ -4,6 +4,7 @@ $prefix: "w3" !default;
 $base-spacing: 8px !default;
 $mobile: 768px !default;
 $tablet: 992px !default;
+$desktop: 1205 !default;
 $breakpoints: (
   "mobile": $mobile,
   "tablet": $tablet,
