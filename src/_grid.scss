@@ -11,7 +11,7 @@ $breakpoints: (
   "desktop": $desktop
 );
 
-#{$prefix}-grid {
+.#{$prefix}-grid {
   display: grid;
 
   &-padding {
@@ -45,7 +45,7 @@ $breakpoints: (
       }
     }
 
-    &-span-all {
+    &-all {
       grid-column: 1 / -1;
     }
   }
