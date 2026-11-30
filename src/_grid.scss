@@ -4,6 +4,11 @@ $prefix: "w3" !default;
 $base-spacing: 8px !default;
 $mobile: 768px !default;
 $tablet: 992px !default;
+$breakpoints: (
+  "mobile": $mobile,
+  "tablet": $tablet,
+  "desktop": $desktop
+);
 
 #{$prefix}-grid {
   display: grid;
@@ -48,10 +53,46 @@ $tablet: 992px !default;
       grid-template-columns: 1fr;
     }
   }
+  @each $name, $width in $breakpoints {
+    @for $cols from 2 through 4 {
+      &-#{$cols}-#{$name} {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+
+        @media (min-width: $width) {
+          grid-template-columns: repeat($cols, minmax(0, 1fr));
+        }
+      }
+    }
+  }
 }
 
 @for $i from 1 through - 3 {
   .#{$prefix}-gap-#{$i * 8} {
     gap: $i * $base-spacing;
+  }
+}
+
+.#{$prefix}-subgrid {
+  display: grid;
+  grid-template-rows: subgrid;
+  @for $i from 1 through 5 {
+    &-rows-#{$i} {
+      grid-row: span $i;
+    }
+    &-row-#{$i} {
+      grid-row: $i;
+    }
+  }
+  &-align {
+    &-start {
+      align-self: start;
+    }
+    &-center {
+      align-self: center;
+    }
+    &-center {
+      align-self: end;
+    }
   }
 }

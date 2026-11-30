@@ -1352,6 +1352,9 @@ a {
 .w3-flex-grow-0 {
   flex-grow: 0;
 }
+.w3-flex-grow-1 {
+  flex-grow: 1;
+}
 .w3-flex-shrink-0 {
   flex-grow: 0;
 }
