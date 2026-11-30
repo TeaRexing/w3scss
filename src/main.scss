@@ -55,7 +55,15 @@ $desktop: 1205px;
   $stripe-light: #ffffff,
 );
 
+// Flex
 @use 'flex' with (
+  $prefix: $prefix,
+  $base-spacing: $base-spacing,
+  $mobile: $mobile,
+  $tablet: $tablet,
+);
+
+@use 'grid' with (
   $prefix: $prefix,
   $base-spacing: $base-spacing,
   $mobile: $mobile,
