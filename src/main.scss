@@ -18,11 +18,11 @@ $color-palette: (
 
 /* Breakpoints */
 // mobile: smaller equal 768px
-$mobile: 768px;
+$mobile: 768px !default;
 // tablet: between 768px and 992px
-$tablet: 992px;
+$tablet: 992px !default;
 // desktop: larger than 1205px
-$desktop: 1205px;
+$desktop: 1205px !default;
 
 /* Modules (https://www.w3schools.com/w3css/w3css_references.asp) */
 // Base
