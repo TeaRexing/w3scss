@@ -1,7 +1,6 @@
 /* Default variables */
 $prefix: "w3" !default;
-$mobile: 600px !default;
-$phablet: 768px !default;
+$mobile: 768px !default;
 $tablet: 992px !default;
 
 /* Modal */
@@ -20,9 +19,6 @@ $tablet: 992px !default;
   @media (max-width: $mobile) {
     padding-top: 30px;
   }
-  @media (max-width: $phablet) {
-    padding-top: 50px;
-  }
   &-content {
     margin: auto;
     background-color: #fff;
@@ -34,8 +30,8 @@ $tablet: 992px !default;
       margin: 0 10px;
       width: auto !important;
     }
-    @media (max-width: $phablet) {
-      width: 500px
+    @media (max-width: $mobile) {
+      width: 650px;
     }
     @media (min-width: calc($tablet + 1px)) {
       width: 900px;

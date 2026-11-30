@@ -17,11 +17,9 @@ $color-palette: (
 ) !default;
 
 /* Breakpoints */
-// mobile: smaller equal 600px
-$mobile: 600px;
-// phablet: between 601px and 768px
-$phablet: 768px;
-// tablet: between 601px/768px and 992px
+// mobile: smaller equal 768px
+$mobile: 768px;
+// tablet: between 768px and 992px
 $tablet: 992px;
 // desktop: larger than 1205px
 $desktop: 1205px;
@@ -107,7 +105,6 @@ $desktop: 1205px;
 @use 'modal' with (
   $prefix: $prefix,
   $mobile: $mobile,
-  $phablet: $phablet,
   $tablet: $tablet,
 );
 
@@ -122,7 +119,6 @@ $desktop: 1205px;
   $base-spacing: $base-spacing,
   $base-font-size: 15px,
   $mobile: $mobile,
-  $phablet: $phablet,
   $tablet: $tablet,
   $desktop: $desktop,
 );

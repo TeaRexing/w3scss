@@ -2,8 +2,7 @@
 $prefix: "w3" !default;
 $base-spacing: 8px !default;
 $base-font-size: 15px !default;
-$mobile: 600px !default;
-$phablet: 768px !default;
+$mobile: 768px !default;
 $tablet: 992px !default;
 $desktop: 1205px !default;
 
@@ -106,10 +105,7 @@ $font-sizes: (16, 18, 20, 24, 30, 32, 36, 48, 64, 72, 96);
     @media (max-width: $mobile) {
       font-size: calc(0.6 * $fs * 1px);
     }
-    @media (min-width: calc($mobile + 1px)) and (max-width: $phablet) {
-      font-size: calc(0.7 * $fs * 1px);
-    }
-    @media (min-width: calc($phablet + 1px)) and (max-width: $tablet) {
+    @media (min-width: calc($mobile + 1px)) and (max-width: $tablet) {
       font-size: calc(0.8 * $fs * 1px);
     }
     @media (min-width: calc($tablet + 1px)) and (max-width: $desktop) {

@@ -6,9 +6,11 @@ $heading-font: Segoe UI !default;
 $code-font: Consolas !default;
 $border-color: #eee !default;
 
-/* W3.CSS 4.15 December 2020 by Jan Egil and Borge Refsnes */
+/* Inspired by W3.CSS 6.05 29 October 2026 */
 html {
   box-sizing: border-box;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 * {
@@ -21,13 +23,10 @@ html {
   }
 }
 
-/* Extract from normalize.css by Nicolas Gallagher and Jonathan Neal git.io/normalize */
-html {
-  text-size-adjust: 100%;
-}
-
 body {
   margin: 0;
+  padding-top: 0.01em;
+  padding-bottom: 0.01em;
 }
 
 article, aside, details, figcaption, figure, footer, header, main, menu, nav, section {
@@ -114,12 +113,6 @@ img {
 code, kbd, pre, samp {
   font-family: $code-font, monospace, monospace;
   font-size: 1em;
-}
-
-hr {
-  box-sizing: content-box;
-  height: 0;
-  overflow: visible;
 }
 
 button, input, select, textarea, optgroup {
@@ -215,6 +208,12 @@ img {
   vertical-align: middle;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-family: $heading-font, Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  margin: 10px 0
+}
+
 h1 {
   font-size: calc(2.4 * $base-font-size);
 }
@@ -239,13 +238,9 @@ h6 {
   font-size: calc(1.0666667 * $base-font-size);
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: $heading-font, Arial, Helvetica, sans-serif;
-  font-weight: 400;
-  margin: 10px 0
-}
-
 hr {
+  box-sizing: border-box;
+  overflow: visible;
   border: 0;
   border-top: 1px solid $border-color;
   margin: 0;

@@ -1,7 +1,7 @@
 /* Default variables */
 $prefix: "w3" !default;
 $base-spacing: 8px !default;
-$mobile: 600px !default;
+$mobile: 768px !default;
 $tablet: 992px !default;
 
 /* Responsive */
@@ -97,19 +97,11 @@ $tablet: 992px !default;
     &.s#{$i} {
       width: calc($i * 100% / 12 - 0.00001%);
     }
-  }
-  @media (min-width: calc($mobile + 1px)) {
-    @for $i from 1 through 12 {
-      &.m#{$i} {
-        width: calc($i * 100% / 12 - 0.00001%);
-      }
+    &.m#{$i} {
+      width: calc($i * 100% / 12 - 0.00001%);
     }
-  }
-  @media (min-width: calc($tablet + 1px)) {
-    @for $i from 1 through 12 {
-      &.l#{$i} {
-        width: calc($i * 100% / 12 - 0.00001%);
-      }
+    &.l#{$i} {
+      width: calc($i * 100% / 12 - 0.00001%);
     }
   }
 }

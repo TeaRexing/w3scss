@@ -120,11 +120,9 @@ $color-palette: (
  - fix these to your liking
  - this will influence the responsive behaviour of containers
 */
-// mobile: smaller equal 600px
-$mobile: 600px;
-// phablet: between 601px and 768px
-$phablet: 768px;
-// tablet: between 601px/768px and 992px
+// mobile: smaller equal 768px
+$mobile: 768px;
+// tablet: between 768px and 992px
 $tablet: 992px;
 // desktop: larger than 1205px
 $desktop: 1205px;

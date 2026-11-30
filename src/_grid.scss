@@ -1,0 +1,57 @@
+@use 'sass:math';
+
+$prefix: "w3" !default;
+$base-spacing: 8px !default;
+$mobile: 768px !default;
+$tablet: 992px !default;
+
+#{$prefix}-grid {
+  display: grid;
+
+  &-padding {
+    display: grid;
+    gap: 2 * $base-spacing;
+  }
+
+  @for $i from 2 through 4 {
+    &-#{$i} {
+      display: grid;
+      grid-template-columns: repeat($i, minmax(0, 1fr));
+    }
+  }
+
+  $start: 150px;
+  $step: 50px;
+
+  @for $i from 0 through 5 {
+    $value: $start + $i * $step;
+
+    &-auto-#{$value} {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100%, $value), 1fr);
+    }
+  }
+
+  &-span {
+    @for $i from 2 through 3 {
+      &-#{$i} {
+        grid-column: span $i;
+      }
+    }
+
+    &-span-all {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: $mobile) {
+    &-mobile {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+@for $i from 1 through - 3 {
+  .#{$prefix}-gap-#{$i * 8} {
+    gap: $i * $base-spacing;
+  }
+}
