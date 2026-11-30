@@ -103,7 +103,7 @@ $gap-steps: 0, 1, 2, 3, 4, 6, 8;
 
   // gap
   @each $step in $gap-steps {
-    &-gap-#{$step * $base-spacing} {
+    &-gap-#{$step * 8} {
       gap: $step * $base-spacing !important;
     }
   }
