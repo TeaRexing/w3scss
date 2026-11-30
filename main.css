@@ -1416,11 +1416,7 @@ a {
 .w3-grid-span-all {
   grid-column: 1/-1;
 }
-@media (max-width: 768px) {
-  .w3-grid-mobile {
-    grid-template-columns: 1fr;
-  }
-}
+
 .w3-grid-2-mobile {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
