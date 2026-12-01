@@ -65,6 +65,7 @@ $wide: 1205px !default;
   $tablet: $tablet,
 );
 
+// Grid
 @use 'grid' with (
   $prefix: $prefix,
   $base-spacing: $base-spacing,
@@ -76,8 +77,7 @@ $wide: 1205px !default;
 // Cards
 @use 'card' with (
   $prefix: $prefix,
-  $base-spacing: $base-spacing,
-  $flex-width: 30 * $base-spacing
+  $base-spacing: $base-spacing
 );
 
 // Responsive
