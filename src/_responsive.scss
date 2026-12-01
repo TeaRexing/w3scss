@@ -55,7 +55,7 @@ $wide: 1205px !default;
 .#{$prefix}-half {
   float: left;
   width: 100%;
-  @media (min-width: calc($mobile + 1px)) {
+  @media (min-width: calc($tablet + 1px)) {
     width: 49.99999%;
   }
 }
@@ -63,7 +63,7 @@ $wide: 1205px !default;
 .#{$prefix}-third {
   float: left;
   width: 100%;
-  @media (min-width: calc($mobile + 1px)) {
+  @media (min-width: calc($tablet + 1px)) {
     width: 33.33333%;
   }
 }
@@ -71,7 +71,7 @@ $wide: 1205px !default;
 .#{$prefix}-twothird {
   float: left;
   width: 100%;
-  @media (min-width: calc($mobile + 1px)) {
+  @media (min-width: calc($table t+ 1px)) {
     width: 66.66666%;
   }
 }
@@ -79,7 +79,7 @@ $wide: 1205px !default;
 .#{$prefix}-quarter {
   float: left;
   width: 100%;
-  @media (min-width: calc($mobile + 1px)) {
+  @media (min-width: calc($tablet + 1px)) {
     width: 24.99999%;
   }
 }
@@ -87,7 +87,7 @@ $wide: 1205px !default;
 .#{$prefix}-threequarter {
   float: left;
   width: 100%;
-  @media (min-width: calc($mobile + 1px)) {
+  @media (min-width: calc($tablet + 1px)) {
     width: 74.99999%;
   }
 }
@@ -113,13 +113,13 @@ $wide: 1205px !default;
 }
 
 .#{$prefix}-hide-small {
-  @media (max-width: $mobile) {
+  @media (max-width: $tablet) {
   display: none !important;
   }
 }
 
 .#{$prefix}-hide-medium {
-  @media (max-width: calc($tablet)) and (min-width: calc($mobile + 1px)) {
+  @media (max-width: calc($mobile)) and (min-width: calc($tablet+ 1px)) {
     display: none !important;
   }
 }
@@ -130,13 +130,19 @@ $wide: 1205px !default;
   }
 }
 
+.#{$prefix}-hide-wide {
+  @media (min-width: calc($desktop + 1px)) {
+    display: none !important;
+  }
+}
+
 .#{$prefix}-image {
   max-width: 100%;
   height: auto;
 }
 
 .#{$prefix}-mobile {
-  @media (max-width: $mobile) {
+  @media (max-width: $tablet) {
     display: block !important;
     width: 100% !important;
   }
