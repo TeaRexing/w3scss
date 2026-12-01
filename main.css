@@ -1669,7 +1669,7 @@ a {
   float: left;
   width: 100%;
 }
-@media (min-width: 1px) {
+@media (min-width: 769px) {
   .w3-half {
     width: 49.99999%;
   }
@@ -1679,7 +1679,7 @@ a {
   float: left;
   width: 100%;
 }
-@media (min-width: 1px) {
+@media (min-width: 769px) {
   .w3-third {
     width: 33.33333%;
   }
@@ -1689,7 +1689,7 @@ a {
   float: left;
   width: 100%;
 }
-@media (min-width: 1px) {
+@media (min-width: 769px) {
   .w3-twothird {
     width: 66.66666%;
   }
@@ -1699,7 +1699,7 @@ a {
   float: left;
   width: 100%;
 }
-@media (min-width: 1px) {
+@media (min-width: 769px) {
   .w3-quarter {
     width: 24.99999%;
   }
@@ -1709,7 +1709,7 @@ a {
   float: left;
   width: 100%;
 }
-@media (min-width: 1px) {
+@media (min-width: 769px) {
   .w3-threequarter {
     width: 74.99999%;
   }
@@ -1832,13 +1832,13 @@ a {
   overflow: hidden;
 }
 
-@media (max-width: 0px) {
+@media (max-width: 768px) {
   .w3-hide-small {
     display: none !important;
   }
 }
 
-@media (max-width: 768px) and (min-width: 1px) {
+@media (max-width: 0px) and (min-width: 769px) {
   .w3-hide-medium {
     display: none !important;
   }
@@ -1850,12 +1850,18 @@ a {
   }
 }
 
+@media (min-width: 993px) {
+  .w3-hide-wide {
+    display: none !important;
+  }
+}
+
 .w3-image {
   max-width: 100%;
   height: auto;
 }
 
-@media (max-width: 0px) {
+@media (max-width: 768px) {
   .w3-mobile {
     display: block !important;
     width: 100% !important;

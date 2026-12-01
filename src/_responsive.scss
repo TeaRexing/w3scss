@@ -119,7 +119,7 @@ $wide: 1205px !default;
 }
 
 .#{$prefix}-hide-medium {
-  @media (max-width: calc($mobile)) and (min-width: calc($tablet+ 1px)) {
+  @media (max-width: calc($mobile)) and (min-width: calc($tablet + 1px)) {
     display: none !important;
   }
 }
