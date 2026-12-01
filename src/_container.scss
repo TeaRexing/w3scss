@@ -63,7 +63,7 @@ $wide: 1205px !default;
   padding: 0;
   margin: 0;
   li {
-    padding: $base-spacing calc(2 * $base-spacing);
+    padding: 0;
     border-bottom: 1px solid #ddd;
     &:last-child {
       border-bottom: none;
