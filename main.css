@@ -4454,6 +4454,29 @@ a {
 .w3-padding-large {
   padding: 24px !important;
 }
+.w3-padding-8 {
+  padding: 8px !important;
+}
+.w3-padding-vertical-8 {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+.w3-padding-horizontal-8 {
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+}
+.w3-padding-top-8 {
+  padding-top: 8px !important;
+}
+.w3-padding-left-8 {
+  padding-left: 8px !important;
+}
+.w3-padding-right-8 {
+  padding-right: 8px !important;
+}
+.w3-padding-bottom-8 {
+  padding-bottom: 8px !important;
+}
 .w3-padding-16 {
   padding: 16px !important;
 }
@@ -4701,6 +4724,29 @@ a {
 }
 .w3-margin-large {
   margin: 24px !important;
+}
+.w3-margin-8 {
+  margin: 8px !important;
+}
+.w3-margin-vertical-8 {
+  margin-top: 8px !important;
+  margin-bottom: 8px !important;
+}
+.w3-margin-horizontal-8 {
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+}
+.w3-margin-top-8 {
+  margin-top: 8px !important;
+}
+.w3-margin-left-8 {
+  margin-left: 8px !important;
+}
+.w3-margin-right-8 {
+  margin-right: 8px !important;
+}
+.w3-margin-bottom-8 {
+  margin-bottom: 8px !important;
 }
 .w3-margin-16 {
   margin: 16px !important;

@@ -27,7 +27,7 @@ $base-spacing: 8px !default;
     padding: calc($base-spacing * 3) !important;
   }
 
-  @for $i from 1 through 10 {
+  @for $i from 0 through 10 {
     $val: math.div($start + $i * $step, 1px);
     &-#{$val} {
       padding: #{$val}px !important;
