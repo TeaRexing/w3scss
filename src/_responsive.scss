@@ -71,7 +71,7 @@ $wide: 1205px !default;
 .#{$prefix}-twothird {
   float: left;
   width: 100%;
-  @media (min-width: calc($table t+ 1px)) {
+  @media (min-width: calc($tablet + 1px)) {
     width: 66.66666%;
   }
 }
