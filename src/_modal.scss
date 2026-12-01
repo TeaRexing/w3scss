@@ -1,7 +1,9 @@
 /* Default variables */
 $prefix: "w3" !default;
-$mobile: 768px !default;
-$tablet: 992px !default;
+$mobile: 0px !default;
+$tablet: 768px !default;
+$desktop: 992px !default;
+$wide: 1205px !default;
 
 /* Modal */
 .#{$prefix}-modal {

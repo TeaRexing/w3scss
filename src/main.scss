@@ -17,12 +17,14 @@ $color-palette: (
 ) !default;
 
 /* Breakpoints */
-// mobile: smaller equal 768px
-$mobile: 768px !default;
+// mobile: larger than 0px and smaller than tablet
+$mobile: 0px !default;
 // tablet: between 768px and 992px
-$tablet: 992px !default;
-// desktop: larger than 1205px
-$desktop: 1205px !default;
+$tablet: 768px !default;
+// desktop: between 992px and 1205px
+$desktop: 992px !default;
+// wide: larger than 1205px
+$wide: 1205px !default;
 
 /* Modules (https://www.w3schools.com/w3css/w3css_references.asp) */
 // Base

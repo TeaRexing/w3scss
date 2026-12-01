@@ -2,8 +2,10 @@
 
 $prefix: "w3" !default;
 $base-spacing: 8px !default;
-$mobile: 768px !default;
-$tablet: 992px !default;
+$mobile: 0px !default;
+$tablet: 768px !default;
+$desktop: 992px !default;
+$wide: 1205px !default;
 $gap-steps: 0, 1, 2, 3, 4, 6, 8;
 
 @function col-width($n) {

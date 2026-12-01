@@ -4,8 +4,10 @@ $base-spacing: 8px !default;
 $code-font: Consolas !default;
 $content-width: 980px !default;
 $auto-width: 1140px !default;
-$tablet: 992px !default;
-$desktop: 1205px !default;
+$mobile: 0px !default;
+$tablet: 768px !default;
+$desktop: 992px !default;
+$wide: 1205px !default;
 
 .#{$prefix}-container {
   padding: 0.01em calc(2 * $base-spacing);

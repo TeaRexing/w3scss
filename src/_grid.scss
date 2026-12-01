@@ -2,13 +2,15 @@
 
 $prefix: "w3" !default;
 $base-spacing: 8px !default;
-$mobile: 768px !default;
-$tablet: 992px !default;
-$desktop: 1205 !default;
+$mobile: 0px !default;
+$tablet: 768px !default;
+$desktop: 992px !default;
+$wide: 1205px !default;
 $breakpoints: (
   "mobile": $mobile,
   "tablet": $tablet,
-  "desktop": $desktop
+  "desktop": $desktop,
+  "wide": $wide
 );
 
 .#{$prefix}-grid {
@@ -55,10 +57,9 @@ $breakpoints: (
     }
   }
   @each $name, $width in $breakpoints {
-    @for $cols from 2 through 4 {
+    @for $cols from 1 through 4 {
       &-#{$cols}-#{$name} {
         display: grid;
-        grid-template-columns: minmax(0, 1fr);
 
         @media (min-width: $width) {
           grid-template-columns: repeat($cols, minmax(0, 1fr));

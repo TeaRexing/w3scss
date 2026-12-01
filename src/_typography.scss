@@ -2,9 +2,10 @@
 $prefix: "w3" !default;
 $base-spacing: 8px !default;
 $base-font-size: 15px !default;
-$mobile: 768px !default;
-$tablet: 992px !default;
-$desktop: 1205px !default;
+$mobile: 0px !default;
+$tablet: 768px !default;
+$desktop: 992px !default;
+$wide : 1205px !default;
 
 /* Typography (Font and Text) */
 .#{$prefix}-tiny {
@@ -98,11 +99,11 @@ $desktop: 1205px !default;
 }
 
 
-$font-sizes: (16, 18, 20, 24, 30, 32, 36, 48, 64, 72, 96);
+$font-sizes: (10, 12, 14, 16, 18, 20, 24, 30, 32, 36, 48, 64, 72, 96);
 @each $fs in $font-sizes {
   .#{$prefix}-responsive-#{$fs} {
-    font-size: #{$fs}px;
-    @media (max-width: $mobile) {
+    font-size: calc(0.5 * $fs * 1px);
+    @media (min-width: $mobile) {
       font-size: calc(0.6 * $fs * 1px);
     }
     @media (min-width: calc($mobile + 1px)) and (max-width: $tablet) {
