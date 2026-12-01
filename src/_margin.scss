@@ -6,34 +6,45 @@ $base-spacing: 8px !default;
 
 /* Margin */
 .#{$prefix}-margin {
-  margin: calc(2 * $base-spacing) !important;
-}
-
-.#{$prefix}-margin {
   $sides : (top, left, right, bottom);
-  @each $side in $sides {
-    &-#{$side} {
-      margin-#{$side}: calc($base-spacing * 2) !important;
-      @for $i from 1 through 20 {
-      $val : $i * $base-spacing;
-        &-#{math.div($val,($val * 0 + 1))} {
-          margin-#{$side}: calc($i * $base-spacing) !important;
-        }
-      } 
-    }
-  }
+  $start: $base-spacing;
+  $step: $base-spacing;
+  margin: $base-spacing calc($base-spacing * 2) !important;
+
   &-none {
     margin: 0 !important;
   }
-  @for $i from 1 through 20 {
-  $val : $i * $base-spacing;
-    &-#{math.div($val,($val * 0 + 1))} {
-      margin: calc($i * $base-spacing);
+
+  &-small {
+    margin: calc($base-spacing / 2) $base-spacing !important;
+  }
+ 
+  &-medium {
+    margin: calc($base-spacing * 1.6) !important;
+  }
+
+  &-large {
+    margin: calc($base-spacing * 3) !important;
+  }
+
+  @for $i from 1 through 10 {
+    $val: math.div($start + $i * $step, 1px);
+    &-#{$val} {
+      margin: #{$val}px !important;
+    }
+    &-vertical-#{$val} {
+      margin-top: #{$val}px !important;
+      margin-bottom: #{$val}px !important;
+    }
+    &-horizontal-#{$val} {
+      margin-left: #{$val}px !important;
+      margin-right: #{$val}px !important;
+    }
+    @each $side in $sides {
+      &-#{$side}-#{$val} {
+        margin-#{$side}: #{$val}px !important;
+      }
     }
   } 
 }
 
-.#{$prefix}-section {
-  margin-top: calc($base-spacing * 2) !important;
-  margin-bottom: calc($base-spacing * 2) !important;
-}

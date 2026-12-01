@@ -91,6 +91,7 @@ $wide: 1205px !default;
 // Layout
 @use 'layout' with (
   $prefix: $prefix,
+  $base-spacing: $base-spacing
 );
 
 // Navigation
