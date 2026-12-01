@@ -6,8 +6,10 @@ $base-spacing: 8px !default;
 
 /* Padding */
 .#{$prefix}-padding {
-  padding: $base-spacing calc($base-spacing * 2) !important;
   $sides : (top, left, right, bottom);
+  $start: $base-spacing;
+  $step: $base-spacing;
+  padding: $base-spacing calc($base-spacing * 2) !important;
 
   &-none {
     padding: 0 !important;
@@ -16,55 +18,32 @@ $base-spacing: 8px !default;
   &-small {
     padding: calc($base-spacing / 2) $base-spacing !important;
   }
+ 
+  &-medium {
+    padding: calc($base-spacing * 1.6) !important;
+  }
 
   &-large {
-    padding: calc($base-spacing * 1.6) calc($base-spacing * 3) !important;
+    padding: calc($base-spacing * 3) !important;
   }
 
-  &-8 {
-    padding-top: calc($base-spacing) !important;
-    padding-bottom: calc($base-spacing) !important;
-  }
-
-  &-16 {
-    padding-top: calc($base-spacing * 2) !important;
-    padding-bottom: calc($base-spacing * 2) !important;
-  }
-
-  &-24 {
-    padding-top: calc($base-spacing * 3) !important;
-    padding-bottom: calc($base-spacing * 3) !important;
-  }
-
-  &-32 {
-    padding-top: calc($base-spacing * 4) !important;
-    padding-bottom: calc($base-spacing * 4) !important;
-  }
-
-  &-48 {
-    padding-top: calc($base-spacing * 6) !important;
-    padding-bottom: calc($base-spacing * 6) !important;
-  }
-
-  &-64 {
-    padding-top: calc($base-spacing * 8) !important;
-    padding-bottom: calc($base-spacing * 8) !important;
-  }
-
-  @each $side in $sides {
-    &-#{$side} {
-      @for $i from 1 through 20 {
-        $val : $i * $base-spacing;
-        &-#{math.div($val,($val * 0 + 1))} {
-          padding-#{$side}: calc($i * $base-spacing) !important;
-        }
+  @for $i from 1 through 10 {
+    $val: math.div($start + $i * $step, 1px);
+    &-#{$val} {
+      padding: #{$val}px !important;
+    }
+    &-vertical-#{$val} {
+      padding-top: #{$val}px !important;
+      padding-bottom: #{$val}px !important;
+    }
+    &-horizontal-#{$val} {
+      padding-left: #{$val}px !important;
+      padding-right: #{$val}px !important;
+    }
+    @each $side in $sides {
+      &-#{$side}-#{$val} {
+        padding-#{$side}: #{$val}px !important;
       }
     }
-    @for $i from 1 through 20 {
-      $val : $i * $base-spacing;
-      &-#{math.div($val,($val * 0 + 1))} {
-        padding: calc($i * $base-spacing) !important;
-      }
-    }
-  }
+  } 
 }
