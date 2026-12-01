@@ -307,7 +307,7 @@ a {
   margin: 0;
 }
 .w3-ul li {
-  padding: 0;
+  padding: 8px 16px;
   border-bottom: 1px solid #ddd;
 }
 .w3-ul li:last-child {
@@ -1838,7 +1838,7 @@ a {
   }
 }
 
-@media (max-width: 0px) and (min-width: 769px) {
+@media (min-width: 769px) {
   .w3-hide-medium {
     display: none !important;
   }
