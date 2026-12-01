@@ -32,6 +32,24 @@ $wide: 1205px !default;
     display: table;
     clear: both
   }
+  &>.#{$prefix}-half {
+    padding: 0 $base-spacing;
+  }
+  &>.#{$prefix}-third {
+    padding: 0 $base-spacing;
+  }
+  &>.#{$prefix}-twothird {
+    padding: 0 $base-spacing;
+  }
+  &>.#{$prefix}-threequarter {
+    padding: 0 $base-spacing;
+  }
+  &>.#{$prefix}-quarter {
+    padding: 0 $base-spacing;
+  }
+  &>.#{$prefix}-col {
+    padding: 0 $base-spacing;
+  }
 }
 
 .#{$prefix}-half {
