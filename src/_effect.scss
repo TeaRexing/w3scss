@@ -69,6 +69,16 @@ $prefix: "w3" !default;
     &:hover {
 	    box-shadow: 0 4px 10px 0 rgba(0,0,0,0.2),0 4px 20px 0 rgba(0,0,0,0.19);
     }
+    &-min {
+      &:hover {
+	      box-shadow: 0 2px 5px 0 rgba(0,0,0,0.2),0 2px 10px 0 rgba(0,0,0,0.19);
+      }
+    }
+    &-max {
+      &:hover {
+	      box-shadow: 0 8px 20px 0 rgba(0,0,0,0.2),0 8px 40px 0 rgba(0,0,0,0.19);
+      }
+    }
   }
   &-opacity {
     &-off:hover {
