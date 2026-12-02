@@ -58,7 +58,7 @@ $base-spacing: 8px !default;
   // Content
   & .#{$prefix}-tooltip-content {
     visibility: hidden;
-    //width: calc(20 * $base-spacing); 
+    width: 250px;
     background-color: #555;
     color: #fff;
     text-align: center;
@@ -70,7 +70,7 @@ $base-spacing: 8px !default;
     z-index: 99;
     bottom: 125%;
     left: 50%;
-    margin-left: -80px;
+    margin-left: -125px;
 
 
     // fade in on  hover
