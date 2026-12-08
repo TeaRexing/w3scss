@@ -74,6 +74,9 @@ $wide: 1205px !default;
       background-color: #ccc;
     }
   }
+  &-flex {
+    display: flex;
+  }
 }
 
 .#{$prefix}-display-container {
