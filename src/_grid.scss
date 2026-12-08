@@ -37,6 +37,27 @@ $breakpoints: (
     }
   }
 
+  &-align {
+    &-around {
+      justify-content: space-around;
+    }
+    &-between {
+      justify-content: space-between;
+    }
+    &-evenly {
+      justify-content: space-evenly;
+    }
+    &-start {
+      justify-content: start;
+    }
+    &-center {
+      justify-content: center;
+    }
+    &-end {
+      justify-content: end;
+    }
+  }
+
   &-padding {
     display: grid;
     gap: 2 * $base-spacing;
