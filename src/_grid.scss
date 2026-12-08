@@ -17,44 +17,99 @@ $breakpoints: (
   display: grid;
 
   &-justify {
-    &-around {
-      justify-content: space-around;
+    &-items {
+      &-start {
+        justify-items: start;
+      }
+
+      &-center {
+        justify-items: center;
+      }
+
+      &-end {
+        justify-items: end;
+      }
+
+      &-stretch {
+        justify-items: stretch;
+      }
     }
-    &-between {
-      justify-content: space-between;
-    }
-    &-evenly {
-      justify-content: space-evenly;
-    }
-    &-start {
-      justify-content: start;
-    }
-    &-center {
-      justify-content: center;
-    }
-    &-end {
-      justify-content: end;
+
+    &-content {
+      &-around {
+        justify-content: space-around;
+      }
+
+      &-between {
+        justify-content: space-between;
+      }
+
+      &-evenly {
+        justify-content: space-evenly;
+      }
+
+      &-start {
+        justify-content: start;
+      }
+
+      &-center {
+        justify-content: center;
+      }
+
+      &-end {
+        justify-content: end;
+      }
     }
   }
 
   &-align {
-    &-around {
-      justify-content: space-around;
+    &-items {
+      &-start {
+        align-items: start;
+      }
+
+      &-center {
+        align-items: center;
+      }
+
+      &-end {
+        align-items: end;
+      }
+
+      &-stretch {
+        align-items: stretch;
+      }
+
+      &-baseline {
+        align-items: baseline;
+      }
     }
-    &-between {
-      justify-content: space-between;
-    }
-    &-evenly {
-      justify-content: space-evenly;
-    }
-    &-start {
-      justify-content: start;
-    }
-    &-center {
-      justify-content: center;
-    }
-    &-end {
-      justify-content: end;
+
+    &-content {
+      &-start {
+        align-items: start;
+      }
+
+      &-center {
+        align-items: center;
+      }
+
+      &-end {
+        align-items: end;
+      }
+
+      &-around {
+        align-content: space-around;
+      }
+
+      &-between {
+        align-content: space-between;
+      }
+
+      &-evenly {
+        align-content: space-evenly;
+      }
+
     }
   }
 
