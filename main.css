@@ -1370,6 +1370,24 @@ a {
 .w3-grid {
   display: grid;
 }
+.w3-grid-justify-around {
+  justify-content: space-around;
+}
+.w3-grid-justify-between {
+  justify-content: space-between;
+}
+.w3-grid-justify-evenly {
+  justify-content: space-evenly;
+}
+.w3-grid-justify-start {
+  justify-content: start;
+}
+.w3-grid-justify-center {
+  justify-content: center;
+}
+.w3-grid-justify-end {
+  justify-content: end;
+}
 .w3-grid-padding {
   display: grid;
   gap: 16px;
