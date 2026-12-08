@@ -1380,6 +1380,7 @@ a {
 }
 .w3-grid-auto {
   display: grid;
+  grid-template-columns: repeat(2, auto);
 }
 .w3-grid-3 {
   display: grid;
@@ -1387,6 +1388,7 @@ a {
 }
 .w3-grid-auto {
   display: grid;
+  grid-template-columns: repeat(3, auto);
 }
 .w3-grid-4 {
   display: grid;
@@ -1394,6 +1396,7 @@ a {
 }
 .w3-grid-auto {
   display: grid;
+  grid-template-columns: repeat(4, auto);
 }
 .w3-grid-auto-150px {
   display: grid;

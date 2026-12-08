@@ -28,6 +28,7 @@ $breakpoints: (
     }
     &-auto {
       display: grid;
+      grid-template-columns: repeat($i, auto);
     }
   }
 
