@@ -1378,7 +1378,7 @@ a {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.w3-grid-auto {
+.w3-grid-2-auto {
   display: grid;
   grid-template-columns: repeat(2, auto);
 }
@@ -1386,7 +1386,7 @@ a {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.w3-grid-auto {
+.w3-grid-3-auto {
   display: grid;
   grid-template-columns: repeat(3, auto);
 }
@@ -1394,7 +1394,7 @@ a {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
-.w3-grid-auto {
+.w3-grid-4-auto {
   display: grid;
   grid-template-columns: repeat(4, auto);
 }

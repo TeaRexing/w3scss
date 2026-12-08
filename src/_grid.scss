@@ -25,10 +25,11 @@ $breakpoints: (
     &-#{$i} {
       display: grid;
       grid-template-columns: repeat($i, minmax(0, 1fr));
-    }
-    &-auto {
-      display: grid;
-      grid-template-columns: repeat($i, auto);
+
+      &-auto {
+        display: grid;
+        grid-template-columns: repeat($i, auto);
+      }
     }
   }
 
@@ -55,11 +56,13 @@ $breakpoints: (
       grid-column: 1 / -1;
     }
   }
+
   @media (max-width: $mobile) {
     &-mobile {
       grid-template-columns: 1fr;
     }
   }
+
   @each $name, $width in $breakpoints {
     @for $cols from 2 through 4 {
       &-#{$cols}-#{$name} {
@@ -83,21 +86,26 @@ $breakpoints: (
 .#{$prefix}-subgrid {
   display: grid;
   grid-template-rows: subgrid;
+
   @for $i from 1 through 5 {
     &-rows-#{$i} {
       grid-row: span $i;
     }
+
     &-row-#{$i} {
       grid-row: $i;
     }
   }
+
   &-align {
     &-start {
       align-self: start;
     }
+
     &-center {
       align-self: center;
     }
+
     &-center {
       align-self: end;
     }
