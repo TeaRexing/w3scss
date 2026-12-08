@@ -28,45 +28,53 @@ $breakpoints: (
     }
   }
 
-  $start: 150px;
-  $step: 50px;
+  &-auto {
+    display: grid;
+    grid-template-columns: repeat($i, auto);
+  }
+}
 
-  @for $i from 0 through 5 {
-    $value: $start + $i * $step;
+$start: 150px;
+$step: 50px;
 
-    &-auto-#{$value} {
+@for $i from 0 through 5 {
+  $value: $start + $i * $step;
+
+  &-auto-#{$value} {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100%, $value), 1fr);
+  }
+}
+
+&-span {
+  @for $i from 2 through 3 {
+    &-#{$i} {
+      grid-column: span $i;
+    }
+  }
+
+  &-all {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: $mobile) {
+  &-mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+@each $name, $width in $breakpoints {
+  @for $cols from 1 through 4 {
+    &-#{$cols}-#{$name} {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(100%, $value), 1fr);
-    }
-  }
 
-  &-span {
-    @for $i from 2 through 3 {
-      &-#{$i} {
-        grid-column: span $i;
-      }
-    }
-
-    &-all {
-      grid-column: 1 / -1;
-    }
-  }
-  @media (max-width: $mobile) {
-    &-mobile {
-      grid-template-columns: 1fr;
-    }
-  }
-  @each $name, $width in $breakpoints {
-    @for $cols from 1 through 4 {
-      &-#{$cols}-#{$name} {
-        display: grid;
-
-        @media (min-width: $width) {
-          grid-template-columns: repeat($cols, minmax(0, 1fr));
-        }
+      @media (min-width: $width) {
+        grid-template-columns: repeat($cols, minmax(0, 1fr));
       }
     }
   }
+}
 }
 
 @for $i from 1 through 3 {
@@ -78,21 +86,26 @@ $breakpoints: (
 .#{$prefix}-subgrid {
   display: grid;
   grid-template-rows: subgrid;
+
   @for $i from 1 through 5 {
     &-rows-#{$i} {
       grid-row: span $i;
     }
+
     &-row-#{$i} {
       grid-row: $i;
     }
   }
+
   &-align {
     &-start {
       align-self: start;
     }
+
     &-center {
       align-self: center;
     }
+
     &-center {
       align-self: end;
     }
