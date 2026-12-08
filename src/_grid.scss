@@ -25,9 +25,6 @@ $breakpoints: (
     &-#{$i} {
       display: grid;
       grid-template-columns: repeat($i, minmax(0, 1fr));
-      &-auto {
-        grid-template-columns: repeat($i, auto);
-      }
     }
   }
 
