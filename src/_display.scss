@@ -48,7 +48,7 @@ $direction: (top, bottom);
     width: 100%;
     z-index: 1;
     &-sticky {
-      #{dir}: 0;
+      #{$dir}: 0;
       position: sticky !important;
     }
   }
